@@ -11,6 +11,8 @@ Backend lain tetap memanggil `http://waha:3000` dan `http://ai-router:20128/v1` 
 ## WAHA
 Dokumentasi resmi: https://waha.devlike.pro/docs/how-to/security/ dan https://waha.devlike.pro/docs/how-to/storages/
 
+- Gunakan image publik `devlikeapro/waha`. Sejak versi `2026.6.1`, fitur yang sebelumnya termasuk WAHA Plus tersedia di WAHA Core tanpa image Plus terpisah.
+- Compose dan `.env.example` repo ini mem-pin `latest-2026.11.1`; cek release resmi sebelum menaikkan pin: https://github.com/devlikeapro/waha/releases
 - Isi `WAHA_API_KEY`, `WAHA_DASHBOARD_USERNAME`, dan `WAHA_DASHBOARD_PASSWORD` di `.env`; gunakan random yang kuat (jangan placeholder).
 - WAHA API di container: `http://waha:3000`, API memakai header `X-Api-Key`.
 - `homelab_waha_sessions` di-mount ke `/app/.sessions` dan `homelab_waha_media` ke `/app/.media`.
