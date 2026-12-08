@@ -4,7 +4,7 @@
 name: homelab-waha
 services:
   waha:
-    image: devlikeapro/waha:${WAHA_IMAGE_TAG:-latest-2026.10.1}
+    image: devlikeapro/waha:${WAHA_IMAGE_TAG:-latest-2026.11.1}
     restart: unless-stopped
     environment:
       WAHA_API_KEY: ${WAHA_API_KEY:?Set a strong WAHA_API_KEY in root .env}
